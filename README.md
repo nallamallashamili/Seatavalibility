@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Welcome to your Lovable project
 
 This project was built with [Lovable](https://lovable.dev).
@@ -31,3 +32,6 @@ npm run dev
 =======
 # ticketbooking
 >>>>>>> fed08d25e7ff03dc6c8b7de28a8d454d9ee92063
+=======
+# Seatavalibility
+>>>>>>> 0837c7770dfec2925f5e8c2ad0a67be4ffefbf22
